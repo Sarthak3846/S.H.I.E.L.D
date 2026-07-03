@@ -800,3 +800,269 @@
     max-width: 92%;
   }
 }
+
+/* ─────────────────────────────────────────────
+   Session ID badge (added with backend integration)
+───────────────────────────────────────────── */
+.session-id-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: rgba(0, 229, 255, 0.04);
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  font-family: var(--font-m);
+  font-size: 10px;
+}
+
+.sid-label {
+  color: var(--text-3);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.sid-value {
+  color: var(--cyan);
+  letter-spacing: 0.06em;
+}
+
+/* Error status variant */
+.chat-status.error {
+  color: var(--red);
+  background: rgba(255, 23, 68, 0.08);
+}
+
+/* ─────────────────────────────────────────────
+   Trajectory Panel
+───────────────────────────────────────────── */
+.trajectory-panel {
+  animation-delay: 0.28s;
+}
+
+.traj-stage-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.traj-stage-label {
+  font-family: var(--font-m);
+  font-size: 10px;
+  color: var(--text-3);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Stage badges — used in sidebar and chat header */
+.stage-badge {
+  font-family: var(--font-m);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  padding: 3px 9px;
+  border-radius: 10px;
+  border: 1px solid currentColor;
+  text-transform: uppercase;
+}
+
+.stage-baseline   { color: var(--green);  background: rgba(0,255,135,0.08); }
+.stage-monitoring { color: var(--cyan);   background: rgba(0,229,255,0.08); }
+.stage-escalating { color: var(--yellow); background: rgba(255,193,7,0.1);  }
+.stage-critical   { color: var(--orange); background: rgba(255,152,0,0.1);  }
+.stage-attack     { color: var(--red);    background: rgba(255,23,68,0.12); }
+
+/* Chart */
+.traj-chart-wrap {
+  background: rgba(0,0,0,0.2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 8px 4px;
+  margin-bottom: 12px;
+}
+
+.traj-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.traj-legend {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  padding-top: 4px;
+}
+
+.legend-cyan {
+  font-family: var(--font-m);
+  font-size: 9px;
+  color: var(--cyan);
+  letter-spacing: 0.04em;
+}
+
+.legend-red {
+  font-family: var(--font-m);
+  font-size: 9px;
+  color: var(--red);
+  letter-spacing: 0.04em;
+}
+
+/* Detected patterns chips */
+.traj-patterns {
+  margin-bottom: 10px;
+}
+
+.traj-patterns-label {
+  font-family: var(--font-m);
+  font-size: 9.5px;
+  color: var(--text-3);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 7px;
+}
+
+.pattern-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.pattern-chip {
+  font-family: var(--font-m);
+  font-size: 9.5px;
+  color: var(--yellow);
+  background: rgba(255,193,7,0.07);
+  border: 1px solid rgba(255,193,7,0.2);
+  border-radius: 10px;
+  padding: 2px 8px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Trajectory reasoning block */
+.traj-reasoning {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}
+
+.traj-reasoning-label {
+  font-family: var(--font-m);
+  font-size: 9.5px;
+  color: var(--text-3);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.traj-reasoning-text {
+  font-family: var(--font-m);
+  font-size: 10.5px;
+  color: var(--text-2);
+  line-height: 1.6;
+  font-style: italic;
+}
+
+/* ─────────────────────────────────────────────
+   Analysis panel — trajectory mini-row
+───────────────────────────────────────────── */
+.analysis-traj-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 10px;
+  margin-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.atraj-label {
+  font-family: var(--font-m);
+  font-size: 10px;
+  color: var(--text-3);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  flex: 1;
+}
+
+.atraj-score {
+  font-family: var(--font-m);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.traj-verdict-note {
+  margin-top: 8px;
+  font-family: var(--font-m);
+  font-size: 10.5px;
+  color: var(--red);
+  padding: 6px 10px;
+  background: rgba(255,23,68,0.07);
+  border: 1px solid rgba(255,23,68,0.2);
+  border-radius: 5px;
+  line-height: 1.4;
+}
+
+/* ─────────────────────────────────────────────
+   Chat header right side
+───────────────────────────────────────────── */
+.chat-header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ─────────────────────────────────────────────
+   Message — trajectory metadata
+───────────────────────────────────────────── */
+.msg-traj-score {
+  font-family: var(--font-m);
+  font-size: 10px;
+  color: var(--text-3);
+  padding: 2px 6px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+}
+
+.msg-reason-badge {
+  font-family: var(--font-m);
+  font-size: 9.5px;
+  color: var(--orange);
+  background: rgba(255,152,0,0.08);
+  border: 1px solid rgba(255,152,0,0.2);
+  padding: 2px 7px;
+  border-radius: 3px;
+  letter-spacing: 0.05em;
+}
+
+/* ─────────────────────────────────────────────
+   Session ID badge + error status
+   (carried over from previous version)
+───────────────────────────────────────────── */
+.session-id-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: rgba(0, 229, 255, 0.04);
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  font-family: var(--font-m);
+  font-size: 10px;
+}
+
+.sid-label {
+  color: var(--text-3);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.sid-value {
+  color: var(--cyan);
+  letter-spacing: 0.06em;
+}
+
+.chat-status.error {
+  color: var(--red);
+  background: rgba(255, 23, 68, 0.08);
+}
