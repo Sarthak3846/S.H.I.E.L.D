@@ -40,9 +40,9 @@ app = FastAPI(
 )
 
 ALLOWED_ORIGINS = [
-    "http://localhost:5173",
-    "http://localhost:3000",
+    "http://localhost:5173",              # Local development
     "http://127.0.0.1:5173",
+    "https://s-h-i-e-l-d-liard.vercel.app",    # Production
 ]
 
 app.add_middleware(
